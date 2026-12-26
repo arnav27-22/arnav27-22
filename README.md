@@ -233,27 +233,7 @@
   </table>
 </td>
     <td style="width:2%;"></td>
-    <td style="width:50%;vertical-align:top;">
-  <table role="presentation" width="100%">
-    <tr>
-      <td style="background-color:#0a0f08;border:1px solid #1a2b1a;border-radius:14px;padding:20px 20px;">
-        <span style="display:inline-block;border-radius:999px;padding:3px 11px;font-size:10px;color:#b8ffd0;letter-spacing:1.5px;font-family:'JetBrains Mono',Consolas,monospace;"><span style="color:#b8ffd0;">●</span> EXPERIMENTAL</span>
-        <br><br>
-        <span style="font-size:20px;font-weight:700;color:#e8f5e1;">Share-FIle</span>
-        <br>
-        <span style="font-size:12px;color:#8aff57;font-family:'JetBrains Mono',Consolas,monospace;">Secure file-sharing platform on Next.js 15 +…</span>
-        <br><br>
-        <span style="font-size:13px;color:#a8c99a;line-height:1.6;display:inline-block;">Secure file-sharing platform on Next.js 15 + React 19: password-protected links, expiration timers, custom aliases, AES-256 encryption, WebRTC peer-to-peer transfer, multi-cloud storage (S3 / R2 / B2) and QR download codes — glassmorphism UI with Framer Motion.</span>
-        <br><br>
-        <span style="font-size:11.5px;color:#6f9c6f;">TypeScript · JavaScript · HTML · CSS</span>
-        <br><br>
-        <a href="https://github.com/arnav27-22/Share-FIle" style="display:inline-block;background-color:#1a2b1a;color:#c8e6b5;text-decoration:none;font-size:12px;font-weight:700;border-radius:8px;padding:7px 14px;">VIEW REPOSITORY ↗</a>
-        <br><br>
-        <span style="font-size:11px;color:#44633f;font-family:'JetBrains Mono',Consolas,monospace;">2026-06-29 · 66 KB</span>
-      </td>
-    </tr>
-  </table>
-</td>
+    <td style="width:50%;"></td>
   </tr>
 </table>
 <br>
@@ -332,7 +312,7 @@
 <div align="center">
 
 <!-- AUTO:CONTRIB_START -->
-<div style="font-size:11px;color:#6f9c6f;font-family:'JetBrains Mono',Consolas,monospace;">1578 contributions · 2025-12-21 → 2026-12-26</div>
+<div style="font-size:11px;color:#6f9c6f;font-family:'JetBrains Mono',Consolas,monospace;">1579 contributions · 2025-12-21 → 2026-12-26</div>
 <!-- AUTO:CONTRIB_END -->
 
 <img width="100%" src="assets/contribution.svg" alt="GitHub contribution calendar for ARNAV PAGARE (@arnav27-22) — real contribution data for the last 12 months, regenerated daily" />
@@ -354,7 +334,7 @@
 ---
 
 <!-- AUTO:SYNC_START -->
-<div style="text-align:center;font-family:'JetBrains Mono',Consolas,monospace;font-size:12px;color:#6f9c6f;letter-spacing:1px;"><span style="color:#39ff14;">●</span> <span style="color:#c8e6b5;">PROFILE DATA SYNCED</span> · <span style="color:#8aff57;">2026-12-26</span> UTC · commits <span style="color:#8aff57;">1572</span> · latest_repo <span style="color:#8aff57;">arom-studio · 2026-07-29</span></div>
+<div style="text-align:center;font-family:'JetBrains Mono',Consolas,monospace;font-size:12px;color:#6f9c6f;letter-spacing:1px;"><span style="color:#39ff14;">●</span> <span style="color:#c8e6b5;">PROFILE DATA SYNCED</span> · <span style="color:#8aff57;">2026-12-26</span> UTC · commits <span style="color:#8aff57;">1573</span> · latest_repo <span style="color:#8aff57;">arom-studio · 2026-07-29</span></div>
 <!-- AUTO:SYNC_END -->
 
 <br/>
