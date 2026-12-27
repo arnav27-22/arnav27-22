@@ -156,9 +156,9 @@
       <span style="display:inline-block;background-color:#0d1508;border:1px solid #1a2b1a;border-radius:999px;padding:4px 12px;margin:2px 3px;"><img src="./assets/tech/html5.svg" width="15" height="15" alt="HTML" style="vertical-align:-2px;"> <span style="font-size:12px;color:#8aff57;">HTML</span></span>
       <span style="display:inline-block;background-color:#0d1508;border:1px solid #1a2b1a;border-radius:999px;padding:4px 12px;margin:2px 3px;"><img src="./assets/tech/css3.svg" width="15" height="15" alt="CSS" style="vertical-align:-2px;"> <span style="font-size:12px;color:#8aff57;">CSS</span></span>
       <span style="display:inline-block;background-color:#0d1508;border:1px solid #1a2b1a;border-radius:999px;padding:4px 12px;margin:2px 3px;"><img src="./assets/tech/docker.svg" width="15" height="15" alt="Docker" style="vertical-align:-2px;"> <span style="font-size:12px;color:#c8e6b5;">Docker</span></span>
+      <span style="display:inline-block;background-color:#0d1508;border:1px solid #1a2b1a;border-radius:999px;padding:4px 12px;margin:2px 3px;"><img src="./assets/tech/vite.svg" width="15" height="15" alt="Vite" style="vertical-align:-2px;"> <span style="font-size:12px;color:#c8e6b5;">Vite</span></span>
       <span style="display:inline-block;background-color:#0d1508;border:1px solid #1a2b1a;border-radius:999px;padding:4px 12px;margin:2px 3px;"><img src="./assets/tech/tailwindcss.svg" width="15" height="15" alt="Tailwind CSS" style="vertical-align:-2px;"> <span style="font-size:12px;color:#c8e6b5;">Tailwind CSS</span></span>
       <span style="display:inline-block;background-color:#0d1508;border:1px solid #1a2b1a;border-radius:999px;padding:4px 12px;margin:2px 3px;"><img src="./assets/tech/framer.svg" width="15" height="15" alt="Framer Motion" style="vertical-align:-2px;"> <span style="font-size:12px;color:#c8e6b5;">Framer Motion</span></span>
-      <span style="display:inline-block;background-color:#0d1508;border:1px solid #1a2b1a;border-radius:999px;padding:4px 12px;margin:2px 3px;"><img src="./assets/tech/vite.svg" width="15" height="15" alt="Vite" style="vertical-align:-2px;"> <span style="font-size:12px;color:#c8e6b5;">Vite</span></span>
       <span style="display:inline-block;background-color:#0d1508;border:1px solid #1a2b1a;border-radius:999px;padding:4px 12px;margin:2px 3px;"><img src="./assets/tech/react.svg" width="15" height="15" alt="React" style="vertical-align:-2px;"> <span style="font-size:12px;color:#c8e6b5;">React</span></span>
       <span style="display:inline-block;background-color:#0d1508;border:1px solid #1a2b1a;border-radius:999px;padding:4px 12px;margin:2px 3px;"><img src="./assets/tech/nextdotjs.svg" width="15" height="15" alt="Next.js" style="vertical-align:-2px;"> <span style="font-size:12px;color:#c8e6b5;">Next.js</span></span>
       <span style="display:inline-block;background-color:#0d1508;border:1px solid #1a2b1a;border-radius:999px;padding:4px 12px;margin:2px 3px;"><img src="./assets/tech/prisma.svg" width="15" height="15" alt="Prisma" style="vertical-align:-2px;"> <span style="font-size:12px;color:#c8e6b5;">Prisma</span></span>
@@ -183,9 +183,9 @@
 <tr><td colspan="2" style="padding-top:12px;font-size:11px;color:#44633f;">TypeScript · JavaScript · HTML · CSS</td></tr>
 <tr>
   <td style="width:22%;text-align:left;font-size:11px;color:#6f9c6f;letter-spacing:2px;vertical-align:middle;">FRAMEWORKS & UI</td>
-  <td style="text-align:left;"><img src="./assets/tech/tailwindcss.svg" alt="Tailwind CSS" title="Tailwind CSS" height="26">&nbsp;&nbsp; <img src="./assets/tech/framer.svg" alt="Framer Motion" title="Framer Motion" height="26">&nbsp;&nbsp; <img src="./assets/tech/vite.svg" alt="Vite" title="Vite" height="26">&nbsp;&nbsp; <img src="./assets/tech/react.svg" alt="React" title="React" height="26">&nbsp;&nbsp; <img src="./assets/tech/nextdotjs.svg" alt="Next.js" title="Next.js" height="26"></td>
+  <td style="text-align:left;"><img src="./assets/tech/vite.svg" alt="Vite" title="Vite" height="26">&nbsp;&nbsp; <img src="./assets/tech/tailwindcss.svg" alt="Tailwind CSS" title="Tailwind CSS" height="26">&nbsp;&nbsp; <img src="./assets/tech/framer.svg" alt="Framer Motion" title="Framer Motion" height="26">&nbsp;&nbsp; <img src="./assets/tech/react.svg" alt="React" title="React" height="26">&nbsp;&nbsp; <img src="./assets/tech/nextdotjs.svg" alt="Next.js" title="Next.js" height="26"></td>
 </tr>
-<tr><td colspan="2" style="padding-top:12px;font-size:11px;color:#44633f;">Tailwind CSS · Framer Motion · Vite · React · Next.js</td></tr>
+<tr><td colspan="2" style="padding-top:12px;font-size:11px;color:#44633f;">Vite · Tailwind CSS · Framer Motion · React · Next.js</td></tr>
 <tr>
   <td style="width:22%;text-align:left;font-size:11px;color:#6f9c6f;letter-spacing:2px;vertical-align:middle;">BACKEND & DATA</td>
   <td style="text-align:left;"><img src="./assets/tech/prisma.svg" alt="Prisma" title="Prisma" height="26">&nbsp;&nbsp; <img src="./assets/tech/express.svg" alt="Express" title="Express" height="26">&nbsp;&nbsp; <img src="./assets/tech/redis.svg" alt="Redis" title="Redis" height="26">&nbsp;&nbsp; <img src="./assets/tech/postgresql.svg" alt="PostgreSQL" title="PostgreSQL" height="26">&nbsp;&nbsp; <img src="./assets/tech/nodedotjs.svg" alt="Node.js" title="Node.js" height="26"></td>
@@ -216,6 +216,29 @@
       <td style="background-color:#0a0f08;border:1px solid #caff3c;border-radius:14px;padding:20px 20px;">
         <span style="display:inline-block;border-radius:999px;padding:3px 11px;font-size:10px;color:#8aff57;letter-spacing:1.5px;font-family:'JetBrains Mono',Consolas,monospace;"><span style="color:#caff3c;">●</span> FLAGSHIP</span>
         <br><br>
+        <span style="font-size:20px;font-weight:700;color:#e8f5e1;">incursion-2227</span>
+        <br>
+        <span style="font-size:12px;color:#8aff57;font-family:'JetBrains Mono',Consolas,monospace;">A cinematic browser-based 3D science-fiction…</span>
+        <br><br>
+        <span style="font-size:13px;color:#a8c99a;line-height:1.6;display:inline-block;">A cinematic browser-based 3D science-fiction action game featuring planetary incursion, orbital combat and futuristic warfare.</span>
+        <br><br>
+        <span style="font-size:11.5px;color:#6f9c6f;">JavaScript · TypeScript · HTML · CSS</span>
+        <br><br>
+        <a href="https://github.com/arnav27-22/incursion-2227" style="display:inline-block;background-color:#caff3c;color:#0a0f08;text-decoration:none;font-size:12px;font-weight:700;border-radius:8px;padding:7px 14px;">VIEW REPOSITORY ↗</a>
+        <a href="https://arnav27-22.github.io/incursion-2227/" style="display:inline-block;background-color:#1a2b1a;color:#c8e6b5;text-decoration:none;font-size:12px;font-weight:600;border-radius:8px;padding:7px 14px;">LIVE DEMO ↗</a>
+        <br><br>
+        <span style="font-size:11px;color:#44633f;font-family:'JetBrains Mono',Consolas,monospace;">2026-12-27 · 42.3 MB</span>
+      </td>
+    </tr>
+  </table>
+</td>
+    <td style="width:2%;"></td>
+    <td style="width:50%;vertical-align:top;">
+  <table role="presentation" width="100%">
+    <tr>
+      <td style="background-color:#0a0f08;border:1px solid #1a2b1a;border-radius:14px;padding:20px 20px;">
+        <span style="display:inline-block;border-radius:999px;padding:3px 11px;font-size:10px;color:#eaff3c;letter-spacing:1.5px;font-family:'JetBrains Mono',Consolas,monospace;"><span style="color:#eaff3c;">●</span> EARLY STAGE</span>
+        <br><br>
         <span style="font-size:20px;font-weight:700;color:#e8f5e1;">arom-studio</span>
         <br>
         <span style="font-size:12px;color:#8aff57;font-family:'JetBrains Mono',Consolas,monospace;">Web design &amp; development agency platform:…</span>
@@ -224,7 +247,7 @@
         <br><br>
         <span style="font-size:11.5px;color:#6f9c6f;">TypeScript · JavaScript · HTML · CSS</span>
         <br><br>
-        <a href="https://github.com/arnav27-22/arom-studio" style="display:inline-block;background-color:#caff3c;color:#0a0f08;text-decoration:none;font-size:12px;font-weight:700;border-radius:8px;padding:7px 14px;">VIEW REPOSITORY ↗</a>
+        <a href="https://github.com/arnav27-22/arom-studio" style="display:inline-block;background-color:#1a2b1a;color:#c8e6b5;text-decoration:none;font-size:12px;font-weight:700;border-radius:8px;padding:7px 14px;">VIEW REPOSITORY ↗</a>
         <a href="https://arom-studio.vercel.app" style="display:inline-block;background-color:#1a2b1a;color:#c8e6b5;text-decoration:none;font-size:12px;font-weight:600;border-radius:8px;padding:7px 14px;">LIVE DEMO ↗</a>
         <br><br>
         <span style="font-size:11px;color:#44633f;font-family:'JetBrains Mono',Consolas,monospace;">1 ⭐ · 2026-07-29 · 18.2 MB</span>
@@ -232,8 +255,6 @@
     </tr>
   </table>
 </td>
-    <td style="width:2%;"></td>
-    <td style="width:50%;"></td>
   </tr>
 </table>
 <br>
@@ -277,10 +298,26 @@
 <div align="center">
 
 <!-- AUTO:LIVE_START -->
-<div style="font-size:11.5px;color:#6f9c6f;font-family:'JetBrains Mono',Consolas,monospace;text-align:center;letter-spacing:1px;">1 verified deployment</div>
+<div style="font-size:11.5px;color:#6f9c6f;font-family:'JetBrains Mono',Consolas,monospace;text-align:center;letter-spacing:1px;">2 verified deployments</div>
 <br>
 <table role="presentation" width="100%" style="max-width:840px;margin:0 auto;">
   <tr>
+    <td style="width:50%;vertical-align:top;">
+  <table role="presentation" width="100%">
+    <tr>
+      <td style="background-color:#0a0f08;border:1px solid #1a2b1a;border-radius:14px;padding:18px 20px;">
+        <span style="font-size:16px;font-weight:700;color:#e8f5e1;">incursion-2227</span>
+        <br>
+        <span style="font-size:12.5px;color:#a8c99a;line-height:1.6;display:inline-block;">A cinematic browser-based 3D science-fiction action game…</span>
+        <br><br>
+        <a href="https://arnav27-22.github.io/incursion-2227" style="display:inline-block;background-color:#caff3c;color:#0a0f08;text-decoration:none;font-size:12px;font-weight:700;border-radius:8px;padding:7px 14px;">LIVE DEMO ↗</a>
+        &nbsp;
+        <a href="https://github.com/arnav27-22/incursion-2227" style="display:inline-block;background-color:#1a2b1a;color:#c8e6b5;text-decoration:none;font-size:12px;font-weight:600;border-radius:8px;padding:7px 14px;">GITHUB</a>
+      </td>
+    </tr>
+  </table>
+</td>
+    <td style="width:2%;"></td>
     <td style="width:50%;vertical-align:top;">
   <table role="presentation" width="100%">
     <tr>
@@ -296,8 +333,6 @@
     </tr>
   </table>
 </td>
-    <td style="width:2%;"></td>
-    <td style="width:50%;"></td>
   </tr>
 </table>
 <br>
@@ -312,7 +347,7 @@
 <div align="center">
 
 <!-- AUTO:CONTRIB_START -->
-<div style="font-size:11px;color:#6f9c6f;font-family:'JetBrains Mono',Consolas,monospace;">1587 contributions · 2025-12-28 → 2026-12-27</div>
+<div style="font-size:11px;color:#6f9c6f;font-family:'JetBrains Mono',Consolas,monospace;">1591 contributions · 2025-12-28 → 2026-12-27</div>
 <!-- AUTO:CONTRIB_END -->
 
 <img width="100%" src="assets/contribution.svg" alt="GitHub contribution calendar for ARNAV PAGARE (@arnav27-22) — real contribution data for the last 12 months, regenerated daily" />
@@ -334,7 +369,7 @@
 ---
 
 <!-- AUTO:SYNC_START -->
-<div style="text-align:center;font-family:'JetBrains Mono',Consolas,monospace;font-size:12px;color:#6f9c6f;letter-spacing:1px;"><span style="color:#39ff14;">●</span> <span style="color:#c8e6b5;">PROFILE DATA SYNCED</span> · <span style="color:#8aff57;">2026-12-27</span> UTC · commits <span style="color:#8aff57;">1581</span> · latest_repo <span style="color:#8aff57;">arom-studio · 2026-07-29</span></div>
+<div style="text-align:center;font-family:'JetBrains Mono',Consolas,monospace;font-size:12px;color:#6f9c6f;letter-spacing:1px;"><span style="color:#39ff14;">●</span> <span style="color:#c8e6b5;">PROFILE DATA SYNCED</span> · <span style="color:#8aff57;">2026-12-27</span> UTC · commits <span style="color:#8aff57;">1585</span> · latest_repo <span style="color:#8aff57;">incursion-2227 · 2026-12-27</span></div>
 <!-- AUTO:SYNC_END -->
 
 <br/>

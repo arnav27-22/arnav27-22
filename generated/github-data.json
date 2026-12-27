@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T14:57:42.860Z",
+  "generatedAt": "2026-12-27T19:31:16.920Z",
   "source": "github-api",
   "user": {
     "login": "arnav27-22",
@@ -24,18 +24,14 @@
       "Dockerfile"
     ]
   },
-  "commits": 1581,
-  "lastPush": "arom-studio · 2026-07-29",
+  "commits": 1585,
+  "lastPush": "incursion-2227 · 2026-12-27",
   "contrib": {
-    "total": 1587,
+    "total": 1591,
     "from": "2025-12-28",
     "to": "2026-12-27"
   },
   "empties": [
-    {
-      "name": "incursion-2227",
-      "url": "https://github.com/arnav27-22/incursion-2227"
-    },
     {
       "name": "Om-ai",
       "url": "https://github.com/arnav27-22/Om-ai"
@@ -46,6 +42,23 @@
     }
   ],
   "projects": [
+    {
+      "name": "incursion-2227",
+      "description": "A cinematic browser-based 3D science-fiction action game featuring planetary incursion, orbital combat and futuristic warfare.",
+      "curated": null,
+      "language": "JavaScript",
+      "languages": {
+        "JavaScript": 62748
+      },
+      "stars": 0,
+      "forks": 0,
+      "pushedAt": "2026-12-27T18:13:21Z",
+      "homepage": "https://arnav27-22.github.io/incursion-2227/",
+      "size": 43271,
+      "hasReadme": true,
+      "score": 106,
+      "status": "FLAGSHIP"
+    },
     {
       "name": "arom-studio",
       "description": null,
@@ -65,7 +78,7 @@
       "size": 18602,
       "hasReadme": true,
       "score": 62,
-      "status": "FLAGSHIP"
+      "status": "EARLY STAGE"
     },
     {
       "name": "Share-FIle",
