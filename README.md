@@ -227,7 +227,7 @@
         <a href="https://github.com/arnav27-22/incursion-2227" style="display:inline-block;background-color:#caff3c;color:#0a0f08;text-decoration:none;font-size:12px;font-weight:700;border-radius:8px;padding:7px 14px;">VIEW REPOSITORY ↗</a>
         <a href="https://arnav27-22.github.io/incursion-2227/" style="display:inline-block;background-color:#1a2b1a;color:#c8e6b5;text-decoration:none;font-size:12px;font-weight:600;border-radius:8px;padding:7px 14px;">LIVE DEMO ↗</a>
         <br><br>
-        <span style="font-size:11px;color:#44633f;font-family:'JetBrains Mono',Consolas,monospace;">2026-12-27 · 42.3 MB</span>
+        <span style="font-size:11px;color:#44633f;font-family:'JetBrains Mono',Consolas,monospace;">2026-12-27 · 66.3 MB</span>
       </td>
     </tr>
   </table>
@@ -347,7 +347,7 @@
 <div align="center">
 
 <!-- AUTO:CONTRIB_START -->
-<div style="font-size:11px;color:#6f9c6f;font-family:'JetBrains Mono',Consolas,monospace;">1591 contributions · 2025-12-28 → 2026-12-27</div>
+<div style="font-size:11px;color:#6f9c6f;font-family:'JetBrains Mono',Consolas,monospace;">1592 contributions · 2025-12-28 → 2026-12-27</div>
 <!-- AUTO:CONTRIB_END -->
 
 <img width="100%" src="assets/contribution.svg" alt="GitHub contribution calendar for ARNAV PAGARE (@arnav27-22) — real contribution data for the last 12 months, regenerated daily" />
@@ -369,7 +369,7 @@
 ---
 
 <!-- AUTO:SYNC_START -->
-<div style="text-align:center;font-family:'JetBrains Mono',Consolas,monospace;font-size:12px;color:#6f9c6f;letter-spacing:1px;"><span style="color:#39ff14;">●</span> <span style="color:#c8e6b5;">PROFILE DATA SYNCED</span> · <span style="color:#8aff57;">2026-12-27</span> UTC · commits <span style="color:#8aff57;">1585</span> · latest_repo <span style="color:#8aff57;">incursion-2227 · 2026-12-27</span></div>
+<div style="text-align:center;font-family:'JetBrains Mono',Consolas,monospace;font-size:12px;color:#6f9c6f;letter-spacing:1px;"><span style="color:#39ff14;">●</span> <span style="color:#c8e6b5;">PROFILE DATA SYNCED</span> · <span style="color:#8aff57;">2026-12-27</span> UTC · commits <span style="color:#8aff57;">1586</span> · latest_repo <span style="color:#8aff57;">incursion-2227 · 2026-12-27</span></div>
 <!-- AUTO:SYNC_END -->
 
 <br/>
